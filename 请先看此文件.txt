@@ -1,0 +1,5 @@
+请将hotel_image放在D盘根目录下!!!
+否则无法正常显示图片（可自行更改盘符）
+
+后端技术：		SpringBoot  Mysql  MybatisPlus
+前端技术：		Vue  Router  Axios   ElementUI  Echarts
