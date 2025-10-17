@@ -33,7 +33,11 @@ npm run serve
 - Echarts 5.6.0
 
 #### 界面图
-
+![登录](hotel_image/%E7%99%BB%E5%BD%95.png)
+![酒店入驻](hotel_image/%E9%85%92%E5%BA%97%E5%85%A5%E9%A9%BB.png)
+![顾客首页](hotel_image/%E9%A6%96%E9%A1%B5.png)
+![酒店入驻审核](hotel_image/%E8%B6%85%E7%BA%A7%E7%AE%A1%E7%90%86%E5%91%98.png)
+![客房管理](hotel_image/%E5%AE%A2%E6%88%BF%E7%AE%A1%E7%90%86.png)
 
 
 ####问题咨询
